@@ -15,26 +15,6 @@ An R project and Shiny dashboard exploring how **tongue-swab testing**, **commun
 | 3. Transmission model | How much could community screening (sputum vs swab) and 3HP scale-up reduce incidence and deaths by 2035? | Compartmental ODE model (`deSolve`), calibrated to WHO incidence and notifications 2015–2024, Latin hypercube uncertainty |
 | 4. Dashboard | Interactive exploration, including a live model run | Shiny + bslib + plotly |
 
-## Repository structure
-
-```
-tb-model-uganda-nepal/
-├── run_all.R                 
-├── R/
-│   ├── 01_prepare_data.R     # WHO data → tidy tables, calibration targets
-│   ├── 02_cascade_model.R    # diagnostic cascade + tornado
-│   ├── 03_calibrate.R        # model calibration with parameter uncertainty
-│   └── 04_scenarios.R        # projections 2027–2035, cases/deaths averted
-├── app/
-│   ├── app.R                 # Shiny dashboard
-│   ├── model_functions.R     # cascade + transmission model 
-│   ├── methods.md            # methods, parameters, limitations, references
-│   └── data/                 # processed results used by the app
-├── data/
-│   ├── raw/                  # WHO CSV files (downloaded 15 Nov 2026)
-│   └── processed/            # outputs of R/ scripts
-└── deploy.R                  
-```
 
 ## Run it
 
